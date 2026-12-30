@@ -7,6 +7,7 @@ A página inicial (`index.html`) apresenta o estúdio e os jogos. As imagens fic
 Cada jogo tem uma pasta com a política de privacidade e a página de suporte que as lojas pedem:
 
 - `enrolada/privacidade.html`
+- `enrolada/privacy.html` (a mesma política, em inglês; mudou uma, muda a outra)
 - `enrolada/suporte.html`
 
 Jogo novo: criar a pasta com as duas páginas, pôr o link no rodapé do `index.html` e, quando houver o que mostrar, um bloco do jogo na página inicial.
